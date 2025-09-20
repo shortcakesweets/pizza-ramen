@@ -1,0 +1,32 @@
+[gd_scene load_steps=3 format=3 uid="uid://dj8j8v7yrd8lr"]
+
+[ext_resource type="Script" uid="uid://c4koq1hdlasi3" path="res://game/gameover.gd" id="1_kxy71"]
+[ext_resource type="Theme" uid="uid://bvco6ly280t62" path="res://font/font.tres" id="1_phsjc"]
+
+[node name="Gameover" type="Node2D"]
+script = ExtResource("1_kxy71")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_right = 1920.0
+offset_bottom = 1080.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="."]
+offset_right = 1920.0
+offset_bottom = 768.0
+theme = ExtResource("1_phsjc")
+theme_override_colors/font_color = Color(1, 0, 0, 1)
+theme_override_font_sizes/font_size = 128
+text = "당신은 죽었습니다."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="."]
+offset_left = 768.0
+offset_top = 672.0
+offset_right = 1280.0
+offset_bottom = 800.0
+theme = ExtResource("1_phsjc")
+text = "메인메뉴로 돌아가기"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

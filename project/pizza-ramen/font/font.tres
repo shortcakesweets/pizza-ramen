@@ -1,0 +1,7 @@
+[gd_resource type="Theme" load_steps=2 format=3 uid="uid://bvco6ly280t62"]
+
+[ext_resource type="FontFile" uid="uid://cqctclmq135q3" path="res://font/Dokdo-Regular.ttf" id="1_ofh7u"]
+
+[resource]
+default_font = ExtResource("1_ofh7u")
+default_font_size = 64
